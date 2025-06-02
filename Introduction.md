@@ -11,9 +11,9 @@ Additionally, there will be resources used to upgrade towers permanently outside
 
 The goal is to survive waves of enemies with continuously increasing difficulty and get a high score.
 
-![Mockup_noTowerSelect](https://github.com/user-attachments/assets/5e8fac18-efcc-4d58-bb10-ddec479b97ae){width=500px}
+<img src="https://github.com/user-attachments/assets/5e8fac18-efcc-4d58-bb10-ddec479b97ae" width=500px/>
 
-![upgrade_tree_mockup_selected](https://github.com/user-attachments/assets/0ec504c1-b40e-4379-b83d-f4e7d33b7ff1){width=500px}
+<img src="https://github.com/user-attachments/assets/0ec504c1-b40e-4379-b83d-f4e7d33b7ff1" width=500px/>
 
 ### Important features
 
